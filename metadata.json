@@ -1,0 +1,7 @@
+{
+  "name": "Terça feira 😃",
+  "description": "A voice-activated AI assistant and web launcher inspired by Iron Man's JARVIS, featuring hotword detection, task scheduling, and chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
